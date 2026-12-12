@@ -1,0 +1,2 @@
+ui/screens/Employee_List
+ui/screens/Employee_Detail

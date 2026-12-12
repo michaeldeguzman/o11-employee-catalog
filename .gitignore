@@ -1,0 +1,17 @@
+Reports/modeldiff/snapshots/
+Reports/modeldiff/*.patch
+
+# Local backups
+.backup-*/
+Reports/.backup-*/
+
+# Kiro transcripts hold a session token and the environment host name
+Transcripts/
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Model diff snapshots and patches, at any depth (includes Reports/lost-run-*)
+**/modeldiff/snapshots/
+**/modeldiff/*.patch
