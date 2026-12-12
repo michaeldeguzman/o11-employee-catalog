@@ -1,6 +1,8 @@
 # Employee Catalog (O11)
 
-EmployeeCatalogO11 is a read-only staff directory. Staff find a colleague's name, job title and email in one place. It is a demo with 20 fictional employees, and it also tests the servicestudio-ui-macos server (called ss-vision-mcp until 0.2.0) for the Service Studio steps the Service Studio MCP can't do.
+This build exists to test [servicestudio-ui-macos](https://github.com/michaeldeguzman/servicestudio-ui-macos) (called ss-vision-mcp until 0.2.0), the macOS UI driver for the Service Studio steps the Service Studio MCP can't do, such as Manage Dependencies and creating apps and modules. Kiro did the model work through the Service Studio MCP and handed every UI step it could to the driver. `Reports/ss-vision-log.md` records each of those steps.
+
+The app itself, EmployeeCatalogO11, is a read-only staff directory with 20 fictional employees. Staff find a colleague's name, job title and email in one place.
 
 - O11 modules: EmployeeCatalog_CS (Service module: Employee entity, Staff role, sample data) and EmployeeCatalog (Reactive Web: Employee_List and Employee_Detail)
 - Environment: personal O11 development environment (<env>)
