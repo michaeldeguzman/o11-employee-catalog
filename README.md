@@ -6,7 +6,7 @@ The app itself, EmployeeCatalogO11, is a read-only staff directory with 20 ficti
 
 - O11 modules: EmployeeCatalog_CS (Service module: Employee entity, Staff role, sample data) and EmployeeCatalog (Reactive Web: Employee_List and Employee_Detail)
 - Environment: personal O11 development environment (<env>)
-- Built with Kiro through the Service Studio MCP, using O11 SDD Base.
+- Built with Kiro through the Service Studio MCP, using [O11 SDD Base](https://github.com/michaeldeguzman/o11-mcp-base).
 
 ## Status
 - First build (spec `employee-catalog`): done and published. Five of six acceptance criteria were proven by the agent. AC-01 (Staff-only access) was closed by hand with a Staff test user.
